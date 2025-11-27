@@ -1,0 +1,32 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+struct student
+{
+       int ID;
+       char name[20];
+       double grade;
+};
+
+void main(void)
+{
+     struct student stud = {10, "juyeop", 4.3};
+     struct student *stdPtr;
+     
+     stdPtr = &stud;
+     
+     stdPtr->ID = 17;
+     strcpy(stdPtr->name,"kIM");
+     stdPtr->grade = 2.0;
+    
+    printf("ID : %i\n", stdPtr->ID);
+    printf("name : %s\n", stdPtr->name);
+    printf("grade : %f\n", stdPtr->grade);
+    
+
+//int main(int argc, char *argv[])
+//{
+  
+  system("PAUSE");	
+  return 0;
+}
